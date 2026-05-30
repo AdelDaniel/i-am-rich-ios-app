@@ -9,13 +9,17 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        ZStack {
+            LinearGradient(gradient: Gradient(colors: [.black, .gray, .black,]), startPoint: .topLeading, endPoint: .bottomTrailing).ignoresSafeArea()
+            VStack {
+                Image("diamond")
+                    .resizable()
+                    .scaledToFit()
+                Text("I Am Very Rich!").font(.system( size: 48, weight: .bold, design: .serif,))
+                    .foregroundStyle(.white)
+            }
+            .padding()
         }
-        .padding()
     }
 }
 
